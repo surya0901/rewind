@@ -1,5 +1,7 @@
 # Rewind
 
+**[Live demo](https://surya0901.github.io/rewind/)**
+
 A small dodge game with one twist: hold space and time runs backwards. Get hit, rewind a second, and try a different way.
 
 ![The player mid rewind, with a fading trail showing the path being undone](docs/rewinding.png)
