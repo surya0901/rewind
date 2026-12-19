@@ -1,0 +1,19 @@
+{
+  "name": "rewind",
+  "version": "1.0.0",
+  "description": "A dodge game where you can rewind time, built on a ring buffer of world snapshots",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
